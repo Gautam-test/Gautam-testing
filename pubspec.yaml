@@ -1,0 +1,13 @@
+name: aurizon_jewelry
+version: 1.0.0+1
+description: Jewelry storefront UI for mobile and web.
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
