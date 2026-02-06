@@ -1,0 +1,240 @@
+:root {
+  --green: #39b332;
+  --text: #2b2f35;
+  --muted: #6f7278;
+  --bg-card: #f7fbf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background: #fff;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1rem 2.5rem;
+  border-bottom: 1px solid #e8ecef;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #5f646c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a.active {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.header-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.search {
+  background: #f7f8f9;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  min-width: 280px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.search input {
+  border: 0;
+  background: transparent;
+  width: 100%;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  padding: 2.5rem;
+  align-items: start;
+}
+
+.hero-copy h1 {
+  margin: 4rem 0 1rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.15;
+}
+
+.hero-copy h1 span,
+.talent-card h2 span {
+  color: var(--green);
+}
+
+.hero-copy p {
+  color: var(--muted);
+  font-size: 1.15rem;
+  max-width: 760px;
+}
+
+.cta-row {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+button {
+  border: 0;
+  font-size: 1.05rem;
+  border-radius: 12px;
+  padding: 0.85rem 1.4rem;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+}
+
+.btn-secondary,
+.btn-outline {
+  border: 1px solid var(--green);
+  background: #fff;
+  color: #2e3137;
+}
+
+.btn-outline {
+  color: #2f9c2a;
+  font-weight: 600;
+}
+
+.highlights {
+  margin-top: 1.8rem;
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.highlights p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.talent-card {
+  background: #fff;
+  border: 1px solid #edf0f2;
+  border-radius: 18px;
+  padding: 1.5rem;
+}
+
+.talent-card h2 {
+  margin-top: 0;
+  font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+}
+
+.subtitle {
+  color: #8a8f97;
+  margin-top: -0.4rem;
+}
+
+.roles-grid {
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(130px, 1fr));
+  gap: 0.9rem;
+}
+
+.role-item {
+  padding: 1rem 0.6rem;
+  background: var(--bg-card);
+  border-radius: 16px;
+  text-align: center;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.role-icon {
+  color: var(--green);
+  font-size: 1.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.role-item h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+@media (max-width: 1080px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy h1 {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    padding: 1rem;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .header-actions {
+    width: 100%;
+  }
+
+  .search {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .hero-layout {
+    padding: 1rem;
+  }
+
+  .roles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .role-item h3 {
+    font-size: 1rem;
+  }
+}
